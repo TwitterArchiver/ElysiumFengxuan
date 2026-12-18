@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1738907027362209792",
+    "conversation_id": "2114797676038394240",
+    "created_at": "2026-10-27T04:18:03.000Z",
+    "display_text_range": [
+      7,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T05:18:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114934628159283399"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1474486270361587722",
+          "start": 0,
+          "username": "EpsBm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114934628159283399",
+    "in_reply_to_user_id": "1474486270361587722",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114797676038394240",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EpsBm 绝世豪猫"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 27083,
+        "height": 1622,
+        "media_key": "13_2114797592257196032",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114797592257196032/img/z7c5MnteJ7ldk_GZ.jpg",
+        "public_metrics": {
+          "view_count": 40830
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114797592257196032/pl/UojRY-uXclAKu6Lr.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114797592257196032/vid/avc1/1080x1622/b6IpvhJSNBujyHGY.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114797592257196032/vid/avc1/480x720/xKGLjbdDaGlXjRTT.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114797592257196032/vid/avc1/320x480/n4Fs4GFuw6YgJjNQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114797592257196032/vid/avc1/720x1080/5QtifjprS-9trjWp.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1738907027362209792",
+        "conversation_id": "2114797676038394240",
+        "created_at": "2026-10-27T04:18:03.000Z",
+        "display_text_range": [
+          7,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T05:18:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114934628159283399"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1474486270361587722",
+              "start": 0,
+              "username": "EpsBm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114934628159283399",
+        "in_reply_to_user_id": "1474486270361587722",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114797676038394240",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EpsBm 绝世豪猫"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114797592257196032"
+          ]
+        },
+        "author_id": "1474486270361587722",
+        "conversation_id": "2114797676038394240",
+        "created_at": "2026-10-26T19:13:51.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T20:13:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114797676038394240"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UwahbKfI8k",
+              "end": 84,
+              "expanded_url": "https://x.com/EpsBm/status/2114797676038394240/video/1",
+              "media_key": "13_2114797592257196032",
+              "start": 61,
+              "url": "https://t.co/UwahbKfI8k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114797676038394240",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "13_2114797592257196032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 422,
+          "impression_count": 93096,
+          "like_count": 5314,
+          "quote_count": 63,
+          "reply_count": 33,
+          "retweet_count": 470
+        },
+        "reply_settings": "everyone",
+        "text": "galiba kucakta kivrilmayi biraz seviyo ama cok emin olamadim https://t.co/UwahbKfI8k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-24T12:58:46.000Z",
+        "description": "可以叫我凤轩或贝茹忧||是只猫猫||她?它?||HRT 2024.05.23||178cm55kg||已有对象||妹妹 @JoelQinmetme ||欢迎互fo||推上私信加QQvx||希望交朋友||有记录以来凤轩三代||摆烂当猫ing",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 60,
+                "username": "JoelQinmetme"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "zako.beer",
+                "end": 23,
+                "expanded_url": "http://zako.beer",
+                "start": 0,
+                "url": "https://t.co/Ol6MCVqEKi"
+              }
+            ]
+          }
+        },
+        "id": "1738907027362209792",
+        "is_identity_verified": false,
+        "location": "笼子里",
+        "most_recent_tweet_id": "2114934628159283399",
+        "name": "贝茹忧_凤轩🐱🌱",
+        "pinned_tweet_id": "2037128205392634265",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1738907027362209792/1789882797",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101546714071207936/snJkNMSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2873,
+          "following_count": 2839,
+          "like_count": 8399,
+          "listed_count": 10,
+          "media_count": 1455,
+          "tweet_count": 11626
+        },
+        "url": "https://t.co/Ol6MCVqEKi",
+        "username": "ElysiumFengxuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-24T21:05:10.000Z",
+        "description": "petrolhead, eşek müzisyen, diecast collector, saat meraklısı, serbest meslek erbabı, hayvan masörü, ekonomist, siyaset uzmanı",
+        "id": "1474486270361587722",
+        "is_identity_verified": false,
+        "location": "🇹🇷",
+        "most_recent_tweet_id": "2114797941059899756",
+        "name": "EpsBm",
+        "pinned_tweet_id": "2086922160497389854",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1474486270361587722/1790916873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092906536385265664/TMYGpG6Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2258,
+          "following_count": 1133,
+          "like_count": 227764,
+          "listed_count": 11,
+          "media_count": 10031,
+          "tweet_count": 37232
+        },
+        "url": "",
+        "username": "EpsBm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
